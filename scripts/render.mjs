@@ -38,7 +38,7 @@ for (const file of files) {
   const composition = await selectComposition({ serveUrl, id: showcase ? "Showcase" : "Short", inputProps, browserExecutable });
   const out = path.join(folder, `${name}.mp4`);
   await renderMedia({ composition, serveUrl, codec: "h264", outputLocation: out, inputProps,
-    crf: 20, x264Preset: "veryfast", audioBitrate: "192k", browserExecutable });
+    crf: 23, x264Preset: "veryfast", audioBitrate: "192k", browserExecutable });
   const legende = [
     `Date de sortie prévue : ${raw.date} à ${raw.postTime || "18:00"} (heure de Paris)`,
     "", "LÉGENDE :", raw.caption, "", brand.fullLink, "", (raw.hashtags || []).join(" "),

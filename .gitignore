@@ -1,3 +1,5 @@
 node_modules/
 out/
 *.log
+videos/**/*.mp4
+public/voix/*.mp3
