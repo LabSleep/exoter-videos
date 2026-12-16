@@ -8,8 +8,8 @@
   "emoji": "💸",
   "scenes": [
     { "target": "chip-3d", "caption": "Des *maps*, des *modèles 3D*, des *scripts*" },
-    { "target": "card-cemetery", "caption": "À partir de *0\u00a0€*" },
-    { "target": "card-slime", "caption": "Des jeux complets à *11,99\u00a0€*" },
+    { "target": "card-cemetery-asset-hand-pain", "caption": "À partir de *0\u00a0€*" },
+    { "target": "card-complete-slime-obby-game", "caption": "Des jeux complets à *11,99\u00a0€*" },
     { "target": "publish", "caption": "Vends *tes créations*" }
   ],
   "ctaTop": "Utilise",
