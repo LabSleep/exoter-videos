@@ -38,7 +38,7 @@ Avec les timings des mots (`words`), vérifie que chaque scène tombe à peu pr�
 - `scenes` : 4 × `{ target, caption }` avec des cibles affichées par `capture_site.mjs`, sous-titres de 2-7 mots. Mets une espace insécable (`\u00a0`) entre un prix et « € ».
 - `ctaTop`, `cta` : courts. `voice: "voix/<date>.mp3"`, `voiceDelay: 4`, `voiceText`.
 - `caption` (moins de 150 caractères + « Lien en bio 🛒 »), `hashtags` (4-6, toujours `#roblox #robloxstudio #exotermarket`), `youtubeTitle`.
-- `date` = demain, `postTime` (heure de Paris : 18:00 en semaine, 14:00 le mercredi, le samedi et le dimanche), `title` (3-7 mots sans accent ni ponctuation, il sert au nom du dossier).
+- `date` = aujourd'hui (la tâche tourne vers 13 h, avant l'heure de publication), `postTime` (heure de Paris : 18:00 en semaine, 14:00 le mercredi, le samedi et le dimanche), `title` (3-7 mots sans accent ni ponctuation, il sert au nom du dossier).
 
 ## Étape 5 : rendu et contrôle qualité
 `VIDEOS_DIR=videos node scripts/render.mjs specs/<fichier>.json` : la vidéo arrive dans `videos/<date> - <titre>/` avec `legende.txt` et `spec.json`.
