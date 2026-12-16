@@ -1,0 +1,25 @@
+{
+  "id": "2026-12-17-0011-jeu-gratuit",
+  "format": "showcase",
+  "date": "2026-12-17",
+  "postTime": "00:31",
+  "title": "00h Ce jeu complet coute 0 euro",
+  "hook": "Chut... ce jeu *complet* coûte *0\u00a0€*",
+  "emoji": "🤫",
+  "accent": "#7CFF6B",
+  "scenes": [
+    { "target": "chip-games", "caption": "Ouvre la catégorie *jeux*" },
+    { "target": "card-asmr-clcky-bomb-game-rea", "caption": "ASMR Clicky Bomb : *gratuit*" },
+    { "target": "card-free-model-water-key", "caption": "Modèle 3D Water Key : *0\u00a0€*" },
+    { "target": "portfolio", "caption": "Montre ton *portfolio*" }
+  ],
+  "ctaTop": "Utilise",
+  "cta": "Des assets dès *0\u00a0€*",
+  "voice": "voix/2026-12-17-0011-jeu-gratuit.mp3",
+  "voiceDelay": 4,
+  "voiceId": "7pDdnNI6PhXmAp0pXFZm",
+  "voiceText": "Chut... ce jeu Roblox complet coûte zéro euro. Ouvre la catégorie jeux, et regarde. ASMR Clicky Bomb : un jeu prêt à l'emploi, totalement gratuit ! Il te faut un modèle 3D en plus ? Water Key, gratuit aussi. Et quand tu crées tes propres assets, montre-les dans ton portfolio. Exoter Market. Le lien est en bio !",
+  "caption": "Un jeu complet et un modèle 3D à 0 €, prêts pour Roblox Studio 🤫 Lien en bio 🛒",
+  "youtubeTitle": "Ce jeu Roblox complet coûte 0 € #shorts",
+  "hashtags": ["#roblox", "#robloxstudio", "#robloxdev", "#devroblox", "#exotermarket"]
+}
