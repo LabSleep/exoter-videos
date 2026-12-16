@@ -1,0 +1,25 @@
+{
+  "id": "2026-12-16-2312-armes",
+  "format": "showcase",
+  "date": "2026-12-16",
+  "postTime": "23:27",
+  "title": "23h Les armes de ton jeu sont moches",
+  "hook": "Les armes de ton jeu sont *moches* ?",
+  "emoji": "⚔️",
+  "accent": "#FF8A3D",
+  "scenes": [
+    { "target": "card-realistics-swords-pack", "caption": "Pack d'épées réalistes : *4,99\u00a0€*" },
+    { "target": "card-realistics-daggers-pack", "caption": "Pack de dagues : *4,99\u00a0€*" },
+    { "target": "card-free-ui-pack", "caption": "Pack d'UI *gratuit*" },
+    { "target": "search", "caption": "Cherche et *gagne du temps*" }
+  ],
+  "ctaTop": "Utilise",
+  "cta": "Équipe *ton jeu*",
+  "voice": "voix/2026-12-16-2312-armes.mp3",
+  "voiceId": "3Tp5mYhT9wrfnry9pzvV",
+  "voiceDelay": 4,
+  "voiceText": "Les armes de ton jeu Roblox sont moches ? Regarde ce pack d'épées réalistes : quatre euros quatre-vingt-dix-neuf. Tu préfères les dagues ? Exactement le même prix ! Et pour tes menus, ce pack d'UI est carrément gratuit. Il te manque un truc ? Cherche-le ici, et gagne du temps. Exoter Market. Le lien est en bio !",
+  "caption": "Épées et dagues réalistes à 4,99 € le pack, et un pack d'UI gratuit pour ton jeu ⚔️ Lien en bio 🛒",
+  "youtubeTitle": "Des armes réalistes pour ton jeu Roblox #shorts",
+  "hashtags": ["#roblox", "#robloxstudio", "#robloxdev", "#gamedev", "#exotermarket"]
+}
