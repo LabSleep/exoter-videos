@@ -1,0 +1,23 @@
+{
+  "id": "2026-12-17-showcase",
+  "format": "showcase",
+  "date": "2026-12-17",
+  "postTime": "18:00",
+  "title": "Gagne de l argent avec Roblox",
+  "hook": "Envie de te faire de l'argent avec *Roblox* ?",
+  "emoji": "💸",
+  "scenes": [
+    { "target": "chip-3d", "caption": "Des *maps*, des *modèles 3D*, des *scripts*" },
+    { "target": "card-cemetery", "caption": "À partir de *0\u00a0€*" },
+    { "target": "card-slime", "caption": "Des jeux complets à *11,99\u00a0€*" },
+    { "target": "publish", "caption": "Vends *tes créations*" }
+  ],
+  "ctaTop": "Utilise",
+  "cta": "Prix *ultra compétitifs*",
+  "voice": "voix/2026-12-17-showcase.mp3",
+  "voiceDelay": 4,
+  "voiceText": "Envie de toi aussi te faire de l'argent avec Roblox ? Regarde ça. Sur Exoter Market, tu trouves des maps, des modèles 3D, des scripts et des UI... à partir de zéro euro. Des jeux complets, prêts à publier, à des prix ultra compétitifs. Et tes propres créations ? Tu peux les vendre, toi aussi. Exoter Market. Le lien est en bio !",
+  "caption": "Maps, modèles 3D, scripts, jeux complets dès 0 € 💸 Et tu peux vendre tes créations. Lien en bio 🛒",
+  "youtubeTitle": "Gagne de l'argent avec Roblox Studio #shorts",
+  "hashtags": ["#roblox", "#robloxstudio", "#robloxdev", "#gamedev", "#exotermarket"]
+}

@@ -1,0 +1,127 @@
+{
+ "image": "site-accueil.png",
+ "width": 1897,
+ "height": 1233,
+ "capturedAt": "2026-12-16",
+ "targets": {
+  "hero": {
+   "x": 24,
+   "y": 135,
+   "w": 1230,
+   "h": 165,
+   "label": "Titre principal"
+  },
+  "search": {
+   "x": 288,
+   "y": 14,
+   "w": 672,
+   "h": 56,
+   "label": "Barre de recherche"
+  },
+  "publish": {
+   "x": 1718,
+   "y": 243,
+   "w": 156,
+   "h": 57,
+   "label": "Bouton Publish"
+  },
+  "signup": {
+   "x": 1749,
+   "y": 15,
+   "w": 124,
+   "h": 54,
+   "label": "Bouton Sign up"
+  },
+  "chip-games": {
+   "x": 786,
+   "y": 464,
+   "w": 96,
+   "h": 36,
+   "label": "Filtre Games"
+  },
+  "chip-maps": {
+   "x": 886,
+   "y": 464,
+   "w": 82,
+   "h": 36,
+   "label": "Filtre Maps"
+  },
+  "chip-3d": {
+   "x": 975,
+   "y": 464,
+   "w": 128,
+   "h": 36,
+   "label": "Filtre 3D Models"
+  },
+  "chip-scripts": {
+   "x": 1108,
+   "y": 464,
+   "w": 96,
+   "h": 36,
+   "label": "Filtre Scripts"
+  },
+  "chip-ui": {
+   "x": 1210,
+   "y": 464,
+   "w": 54,
+   "h": 36,
+   "label": "Filtre UI"
+  },
+  "card-swords": {
+   "x": 24,
+   "y": 598,
+   "w": 360,
+   "h": 202,
+   "label": "Realistics Swords Pack",
+   "price": "4,99 €"
+  },
+  "card-cemetery": {
+   "x": 396,
+   "y": 598,
+   "w": 360,
+   "h": 202,
+   "label": "Cemetery Asset (Hand Paint)",
+   "price": "Gratuit"
+  },
+  "card-daggers": {
+   "x": 768,
+   "y": 598,
+   "w": 360,
+   "h": 202,
+   "label": "Realistics Daggers Pack",
+   "price": "4,99 €"
+  },
+  "card-bomb": {
+   "x": 1140,
+   "y": 598,
+   "w": 360,
+   "h": 202,
+   "label": "Asmr Clicky Bomb Game",
+   "price": "Gratuit"
+  },
+  "card-slime": {
+   "x": 1512,
+   "y": 598,
+   "w": 360,
+   "h": 202,
+   "label": "Complete Slime Obby Game",
+   "price": "11,99 €"
+  },
+  "card-uipack": {
+   "x": 24,
+   "y": 814,
+   "w": 360,
+   "h": 202,
+   "label": "Free UI Pack",
+   "price": "Gratuit"
+  },
+  "card-water": {
+   "x": 396,
+   "y": 814,
+   "w": 360,
+   "h": 202,
+   "label": "Free Model Water key",
+   "price": "Gratuit"
+  }
+ }
+}

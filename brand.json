@@ -1,0 +1,13 @@
+{
+  "name": "Exoter Market",
+  "url": "exoter-market.vercel.app",
+  "fullLink": "https://exoter-market.vercel.app/u/LabSleepStudio",
+  "tagline": "Achète et vends tes assets Roblox Studio",
+  "palettes": [
+    {"bg1": "#06101F", "bg2": "#0B3A66", "accent": "#13AFF0", "text": "#FFFFFF"},
+    {"bg1": "#0B0B1A", "bg2": "#2A0E5C", "accent": "#13AFF0", "text": "#FFFFFF"},
+    {"bg1": "#0A1428", "bg2": "#0E4C8A", "accent": "#FFC83D", "text": "#FFFFFF"},
+    {"bg1": "#06140E", "bg2": "#0F5C3A", "accent": "#13AFF0", "text": "#FFFFFF"},
+    {"bg1": "#1A0A0F", "bg2": "#5A1030", "accent": "#5CF2FF", "text": "#FFFFFF"}
+  ]
+}
