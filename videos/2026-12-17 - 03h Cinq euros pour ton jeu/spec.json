@@ -1,0 +1,43 @@
+{
+  "id": "2026-12-17-0311-cinq-euros",
+  "format": "showcase",
+  "date": "2026-12-17",
+  "postTime": "03:30",
+  "title": "03h Cinq euros pour ton jeu",
+  "hook": "T'as que *5 €* pour *ton jeu* ?",
+  "emoji": "🪙",
+  "accent": "#FF6BD6",
+  "scenes": [
+    {
+      "target": "card-realistics-daggers-pack",
+      "caption": "Dagues réalistes : *4,99 €*"
+    },
+    {
+      "target": "card-cemetery-asset-hand-pain",
+      "caption": "Garde ton *centime*, c'est gratuit"
+    },
+    {
+      "target": "card-free-model-water-key",
+      "caption": "Encore un modèle à *0 €*"
+    },
+    {
+      "target": "tab-toprated",
+      "caption": "Explore les *mieux notés*"
+    }
+  ],
+  "ctaTop": "Utilise",
+  "cta": "Petit budget, *gros jeu*",
+  "voice": "voix/2026-12-17-0311-cinq-euros.mp3",
+  "voiceDelay": 4,
+  "voiceId": "3Tp5mYhT9wrfnry9pzvV",
+  "voiceText": "T'as que cinq euros pour ton jeu Roblox ? Prends ce pack de dagues réalistes : quatre euros quatre-vingt-dix-neuf. Il te reste un centime ? Garde-le : ce cimetière peint à la main est gratuit ! Et la Water Key, ce modèle 3D ? Gratuite aussi. Tu veux continuer ? Va voir les assets les mieux notés. Exoter Market. Le lien est en bio !",
+  "caption": "Des dagues réalistes, un cimetière et un modèle 3D pour moins de 5 € 🪙 Lien en bio 🛒",
+  "youtubeTitle": "Que faire avec 5 € pour ton jeu Roblox ? #shorts",
+  "hashtags": [
+    "#roblox",
+    "#robloxstudio",
+    "#robloxassets",
+    "#robloxdev",
+    "#exotermarket"
+  ]
+}
