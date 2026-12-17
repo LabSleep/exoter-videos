@@ -1,0 +1,25 @@
+{
+  "id": "2026-12-17-0211-defi-week-end",
+  "format": "showcase",
+  "date": "2026-12-17",
+  "postTime": "02:32",
+  "title": "02h Defi sors ton jeu ce week end",
+  "hook": "Défi : sors ton *premier jeu* ce *week-end*",
+  "emoji": "🏁",
+  "accent": "#FFC83D",
+  "scenes": [
+    { "target": "card-complete-slime-obby-game", "caption": "Slime Obby complet : *11,99\u00a0€*" },
+    { "target": "card-free-ui-pack", "caption": "Ta boutique en jeu : *0\u00a0€*" },
+    { "target": "tab-latest", "caption": "Surveille les *nouveautés*" },
+    { "target": "publish", "caption": "Publie et vends *tes assets*" }
+  ],
+  "ctaTop": "Utilise",
+  "cta": "Relève *le défi*",
+  "voice": "voix/2026-12-17-0211-defi-week-end.mp3",
+  "voiceDelay": 4,
+  "voiceId": "jGpnMdbhtKgQbVrYezOx",
+  "voiceText": "Défi : sors ton premier jeu Roblox ce week-end. Pars de ce Slime Obby complet, à onze euros quatre-vingt-dix-neuf. Pour la boutique du jeu ? Ce pack d'UI est gratuit. Ensuite, surveille les nouveautés pour l'améliorer. Et tes propres assets ? Publie-les, et vends-les ici ! Exoter Market. Le lien est en bio !",
+  "caption": "Un Slime Obby prêt à publier à 11,99 € pour sortir ton premier jeu Roblox 🏁 Lien en bio 🛒",
+  "youtubeTitle": "Défi : sors ton premier jeu Roblox ce week-end #shorts",
+  "hashtags": ["#roblox", "#robloxstudio", "#obby", "#robloxdev", "#exotermarket"]
+}
