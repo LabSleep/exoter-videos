@@ -1,0 +1,43 @@
+{
+  "id": "2026-12-17-0411-erreur-debutant",
+  "format": "showcase",
+  "date": "2026-12-17",
+  "postTime": "04:29",
+  "title": "04h L erreur de debutant sur Roblox",
+  "hook": "L'*erreur* de *débutant* sur Roblox ?",
+  "emoji": "🤦",
+  "accent": "#5CF2FF",
+  "scenes": [
+    {
+      "target": "chip-scripts",
+      "caption": "Bloqué ? Fouille les *scripts*"
+    },
+    {
+      "target": "chip-systems",
+      "caption": "Une catégorie *systèmes*"
+    },
+    {
+      "target": "card-free-ui-pack",
+      "caption": "Ton interface : *0 €*"
+    },
+    {
+      "target": "portfolio",
+      "caption": "Montre *tes créations*"
+    }
+  ],
+  "ctaTop": "Utilise",
+  "cta": "Ne fais plus *tout seul*",
+  "voice": "voix/2026-12-17-0411-erreur-debutant.mp3",
+  "voiceDelay": 4,
+  "voiceId": "7pDdnNI6PhXmAp0pXFZm",
+  "voiceText": "L'erreur de débutant sur Roblox ? Tout faire tout seul. Un script te bloque ? Fouille la catégorie scripts. Un système à créer ? Il y a une catégorie pour ça aussi ! Et ton interface ? Ce pack d'UI est gratuit. Ensuite, montre tes créations dans ton portfolio. Exoter Market. Le lien est en bio !",
+  "caption": "Scripts, systèmes, UI gratuite : arrête de tout faire tout seul 🤦 Lien en bio 🛒",
+  "youtubeTitle": "L'erreur de débutant sur Roblox Studio #shorts",
+  "hashtags": [
+    "#roblox",
+    "#robloxstudio",
+    "#robloxscript",
+    "#robloxdev",
+    "#exotermarket"
+  ]
+}
