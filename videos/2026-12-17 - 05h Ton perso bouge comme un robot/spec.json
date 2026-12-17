@@ -1,0 +1,43 @@
+{
+  "id": "2026-12-17-0511-perso-robot",
+  "format": "showcase",
+  "date": "2026-12-17",
+  "postTime": "05:31",
+  "title": "05h Ton perso bouge comme un robot",
+  "hook": "Ton *perso* bouge comme un *robot* ?",
+  "emoji": "🤖",
+  "accent": "#13AFF0",
+  "scenes": [
+    {
+      "target": "chip-animation",
+      "caption": "Une catégorie *animations*"
+    },
+    {
+      "target": "chip-avatars",
+      "caption": "Change de look : *avatars*"
+    },
+    {
+      "target": "card-realistics-swords-pack",
+      "caption": "L'épée qu'il lui faut : *4,99 €*"
+    },
+    {
+      "target": "publish",
+      "caption": "Vends *tes animations*"
+    }
+  ],
+  "ctaTop": "Utilise",
+  "cta": "Donne *vie* à ton jeu",
+  "voice": "voix/2026-12-17-0511-perso-robot.mp3",
+  "voiceDelay": 4,
+  "voiceId": "IHngRooVccHyPqB4uQkG",
+  "voiceText": "Ton perso Roblox bouge comme un robot ? Ici, t'as une catégorie rien que pour les animations. Son look est triste ? Y'en a une pour les avatars aussi ! Et mets-lui une vraie épée en main : ce pack réaliste est à quatre euros quatre-vingt-dix-neuf. T'animes toi-même ? Publie tes créations, et vends-les ! Exoter Market. Le lien est en bio !",
+  "caption": "Animations, avatars, épées réalistes : donne vie à ton perso 🤖 Lien en bio 🛒",
+  "youtubeTitle": "Ton perso Roblox bouge comme un robot ? #shorts",
+  "hashtags": [
+    "#roblox",
+    "#robloxstudio",
+    "#robloxanimation",
+    "#robloxdev",
+    "#exotermarket"
+  ]
+}
